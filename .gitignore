@@ -1,0 +1,7 @@
+.env
+__pycache__/
+*.pyc
+*.pyo
+new_urls_found.log
+removed_urls.log
+all_urls.txt
